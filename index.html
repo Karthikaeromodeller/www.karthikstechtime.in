@@ -1,58 +1,26 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Karthik’s Tech Time</title>
-<meta name="description" content="Simple tech tips, tutorials and guides from Karthik.">
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Karthik’s Tech Time | Experimental prototypes</title>
+<meta name="description" content="Experimental UAV, ornithopter and rocket prototypes from Karthik’s Tech Time.">
 <style>
-:root{color-scheme:light dark;--bg:#f3f6fb;--ink:#14213d;--blue:#1f4fd8;--sun:#ffc533;--line:#cbd5ea}
-@media (prefers-color-scheme:dark){:root{--bg:#101a30;--ink:#e8eefc;--blue:#8fb0ff;--line:#2c3a5c}}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:1.05rem/1.6 Figtree,system-ui,sans-serif}
-.wrap{max-width:52rem;margin:auto;padding:0 1.25rem}
-h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1}
-nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem;padding-top:1.25rem}
-a{color:var(--blue);font-weight:600}
-nav div{display:flex;gap:1.25rem}
-header{padding:4rem 0}
-h1{font-size:clamp(2.6rem,9vw,5rem);margin:0 0 1rem}
-.time{display:inline-block;background:var(--sun);color:#14213d;border-radius:999px;padding:.2rem 1rem;font-weight:600}
-section{border-top:2px solid var(--line);padding:2rem 0}
-h3{margin:1.5rem 0 .25rem}
-p{max-width:38rem;margin:.5rem 0}
-footer{padding:2rem 0}
-</style>
-</head>
-<body>
-<div class="wrap">
-<nav><strong>Karthik’s Tech Time</strong><div><a href="#topics">Topics</a><a href="#about">About</a><a href="#contact">Contact</a></div></nav>
-<header>
-<p class="time" id="greet">Welcome</p>
-<h1>Time to make tech simple</h1>
-<p>Easy tips, tutorials and guides for your phone, computer and the internet.</p>
-</header>
-<section id="topics">
-<h2>What you’ll find here</h2>
-<h3>Mobile tips</h3><p>Settings, apps and fixes that make your phone easier to use.</p>
-<h3>Computer how-tos</h3><p>Step-by-step help with everyday PC tasks.</p>
-<h3>Online safety</h3><p>How to spot scams and protect your accounts.</p>
-</section>
-<section id="about">
-<h2>About</h2>
-<p>I’m Karthik. I started this site to explain technology in plain language.</p>
-</section>
-<section id="contact">
-<h2>Contact</h2>
-<p>Have a tech question? Email <a href="mailto:you@example.com">you@example.com</a></p>
-</section>
-<footer>© <span id="year">2026</span> karthikstechtime.in</footer>
-</div>
-<script>
-var d=new Date(),h=d.getHours();
-document.getElementById('greet').textContent=(h<12?'Good morning':h<17?'Good afternoon':'Good evening')+', it’s tech time';
-document.getElementById('year').textContent=d.getFullYear();
-</script>
-</body>
-</html>
+:root{color-scheme:light dark;--bg:#f3f6fb;--ink:#14213d;--link:#1f4fd8;--line:#cbd5ea}
+@media (prefers-color-scheme:dark){:root{--bg:#101a30;--ink:#e8eefc;--link:#8fb0ff;--line:#2c3a5c}}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.05rem/1.6 system-ui,sans-serif}
+main{max-width:64rem;margin:auto;padding:1.25rem}
+h1{font-size:clamp(2.2rem,8vw,4rem);line-height:1.1;margin:2rem 0 .5rem}
+h2{line-height:1.2}
+a{color:var(--link);font-weight:600}
+nav{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;margin:1.5rem 0}
+section{border-top:2px solid var(--line);padding:1.5rem 0}
+p{max-width:44rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem}
+figure{margin:0}
+img{width:100%;aspect-ratio:4/3;object-fit:contain;background:#0d1424;border-radius:8px}
+</style></head><body><main>
+<strong>Karthik’s Tech Time</strong>
+<h1>Experimental flying prototypes</h1>
+<p>Design, build and flight testing of UAVs, a mechanical bird and a DIY rocket, by Karthik.</p>
+<nav><a href="#p1">3D Printed VTOL</a><a href="#p2">FW Airplane - 2m</a><a href="#p3">Ornithopter</a><a href="#p4">Single Rotor - Ducted Fan</a><a href="#p5">DIY Rocket System</a><a href="#contact">Contact</a></nav>
+<section id="p1"><h2>3D Printed VTOL</h2><p>This project explores the design and development of a 3D-printed Vertical Take-Off and Landing (VTOL) aircraft, combining additive manufacturing with advanced UAV engineering. It focuses on lightweight structural design, component integration, propulsion configuration, aerodynamic performance, vertical take-off, hovering stability and transition between multirotor and fixed-wing flight. The project also demonstrates flight controller integration, control system configuration and autonomous flight capabilities.</p><div class="grid"><figure><a href="https://youtube.com/shorts/GO0_wVQxktI?feature=share" target="_blank" rel="noopener"><img src="images/drone01.jpg" alt="3D Printed VTOL, photo 1" loading="lazy"></a><figcaption><a href="https://youtube.com/shorts/GO0_wVQxktI?feature=share" target="_blank" rel="noopener">Watch video 1 on YouTube</a></figcaption></figure><figure><a href="https://youtube.com/shorts/jiaTi5r28uk?feature=share" target="_blank" rel="noopener"><img src="images/drone02.jpg" alt="3D Printed VTOL, photo 2" loading="lazy"></a><figcaption><a href="https://youtube.com/shorts/jiaTi5r28uk?feature=share" target="_blank" rel="noopener">Watch video 2 on YouTube</a></figcaption></figure><figure><a href="https://youtube.com/shorts/0pYNVKWV2yc?feature=share" target="_blank" rel="noopener"><img src="images/drone03.jpg" alt="3D Printed VTOL, photo 3" loading="lazy"></a><figcaption><a href="https://youtube.com/shorts/0pYNVKWV2yc?feature=share" target="_blank" rel="noopener">Watch video 3 on YouTube</a></figcaption></figure><figure><a href="https://youtube.com/shorts/qRB1-eAGzgo?feature=share" target="_blank" rel="noopener"><img src="images/drone04.jpg" alt="3D Printed VTOL, photo 4" loading="lazy"></a><figcaption><a href="https://youtube.com/shorts/qRB1-eAGzgo?feature=share" target="_blank" rel="noopener">Watch video 4 on YouTube</a></figcaption></figure></div></section><section id="p2"><h2>FW Airplane - 2m</h2><p>This project involves the assembly, integration and flight testing of a commercially available 2-metre wingspan 757 fixed-wing aircraft kit. The ready-to-build airframe is customised with a Pixhawk-based flight controller and integrated with ArduPilot open-source autopilot firmware. The project focuses on flight controller installation, electronic system integration, parameter configuration, control surface calibration, flight mode setup and autonomous navigation.</p><div class="grid"><figure><a href="https://youtube.com/shorts/FopJ5WHcqDU?feature=share" target="_blank" rel="noopener"><img src="images/drone05.jpg" alt="FW Airplane - 2m, photo 1" loading="lazy"></a><figcaption><a href="https://youtube.com/shorts/FopJ5WHcqDU?feature=share" target="_blank" rel="noopener">Watch video 1 on YouTube</a></figcaption></figure><figure><a href="https://youtube.com/shorts/RZ4hTDjBPlo?feature=share" target="_blank" rel="noopener"><img src="images/drone06.jpg" alt="FW Airplane - 2m, photo 2" loading="lazy"></a><figcaption><a href="https://youtube.com/shorts/RZ4hTDjBPlo?feature=share" target="_blank" rel="noopener">Watch video 2 on YouTube</a></figcaption></figure><figure><a href="https://youtube.com/shorts/IXVojXxTFCU?feature=share" target="_blank" rel="noopener"><img src="images/drone07.jpg" alt="FW Airplane - 2m, photo 3" loading="lazy"></a><figcaption><a href="https://youtube.com/shorts/IXVojXxTFCU?feature=share" target="_blank" rel="noopener">Watch video 3 on YouTube</a></figcaption></figure><figure><a href="https://youtube.com/shorts/ufEREDxsYFI?feature=share" target="_blank" rel="noopener"><img src="images/drone08.jpg" alt="FW Airplane - 2m, photo 4" loading="lazy"></a><figcaption><a href="https://youtube.com/shorts/ufEREDxsYFI?feature=share" target="_blank" rel="noopener">Watch video 4 on YouTube</a></figcaption></figure></div></section><section id="p3"><h2>Ornithopter</h2><p>This project explores biomimetic flight technology through the development of a battery-powered mechanical bird (ornithopter). It features a carbon-fibre body, mechanically actuated flapping wings and an optimised gear transmission mechanism that converts motor rotation into reciprocating wing movement. The project focuses on mechanical efficiency, lightweight construction, aerodynamic forces, wing movement coordination and fully manual flight control.</p><div class="grid"><figure><a href="https://youtube.com/shorts/1cVvMeKBAoM?feature=share" target="_blank" rel="noopener"><img src="images/drone09.jpg" alt="Ornithopter, photo 1" loading="lazy"></a><figcaption><a href="https://youtube.com/shorts/1cVvMeKBAoM?feature=share" target="_blank" rel="noopener">Watch video 1 on YouTube</a></figcaption></figure><figure><a href="https://youtube.com/shorts/kXuzIVgMuk0?feature=share" target="_blank" rel="noopener"><img src="images/drone10.jpg" alt="Ornithopter, photo 2" loading="lazy"></a><figcaption><a href="https://youtube.com/shorts/kXuzIVgMuk0?feature=share" target="_blank" rel="noopener">Watch video 2 on YouTube</a></figcaption></figure><figure><a href="https://youtube.com/shorts/RQKN6J1CFeE?si=qD8pDyYqAxqHQ8o_" target="_blank" rel="noopener"><img src="images/drone11.jpg" alt="Ornithopter, photo 3" loading="lazy"></a><figcaption><a href="https://youtube.com/shorts/RQKN6J1CFeE?si=qD8pDyYqAxqHQ8o_" target="_blank" rel="noopener">Watch video 3 on YouTube</a></figcaption></figure><figure><a href="https://youtube.com/shorts/n6RQcNmCvn4?feature=share" target="_blank" rel="noopener"><img src="images/drone12.jpg" alt="Ornithopter, photo 4" loading="lazy"></a><figcaption><a href="https://youtube.com/shorts/n6RQcNmCvn4?feature=share" target="_blank" rel="noopener">Watch video 4 on YouTube</a></figcaption></figure></div></section><section id="p4"><h2>Single Rotor - Ducted Fan</h2><p>This experimental project explores an unconventional single-rotor UAV configuration powered by an electric ducted fan (EDF) propulsion system. Unlike conventional multirotor drones, this design uses a single ducted fan as its primary propulsion unit, with four servo-actuated control surfaces/mechanisms to enable movement and manoeuvring in different directions. The aircraft is integrated with a Pixhawk-based flight controller running ArduPilot firmware, providing electronic flight stabilisation, attitude control and pilot command processing. The project focuses on innovative mechanical architecture, ducted fan propulsion, flight control integration, aerodynamic stability and experimental flight testing to explore an alternative approach to conventional multirotor UAV design.</p><div class="grid"><figure><a href="https://youtube.com/shorts/13B3ORSP5TM?feature=share" target="_blank" rel="noopener"><img src="images/drone13.jpg" alt="Single Rotor - Ducted Fan, photo 1" loading="lazy"></a><figcaption><a href="https://youtube.com/shorts/13B3ORSP5TM?feature=share" target="_blank" rel="noopener">Watch video 1 on YouTube</a></figcaption></figure><figure><a href="https://youtube.com/shorts/oX6IsfBmk5w?feature=share" target="_blank" rel="noopener"><img src="images/drone14.jpg" alt="Single Rotor - Ducted Fan, photo 2" loading="lazy"></a><figcaption><a href="https://youtube.com/shorts/oX6IsfBmk5w?feature=share" target="_blank" rel="noopener">Watch video 2 on YouTube</a></figcaption></figure><figure><a href="https://youtube.com/shorts/-dJh3_GUgEI?feature=share" target="_blank" rel="noopener"><img src="images/drone15.jpg" alt="Single Rotor - Ducted Fan, photo 3" loading="lazy"></a><figcaption><a href="https://youtube.com/shorts/-dJh3_GUgEI?feature=share" target="_blank" rel="noopener">Watch video 3 on YouTube</a></figcaption></figure><figure><a href="https://youtube.com/shorts/ko6jaLgAfqU?feature=share" target="_blank" rel="noopener"><img src="images/drone16.jpg" alt="Single Rotor - Ducted Fan, photo 4" loading="lazy"></a><figcaption><a href="https://youtube.com/shorts/ko6jaLgAfqU?feature=share" target="_blank" rel="noopener">Watch video 4 on YouTube</a></figcaption></figure></div></section><section id="p5"><h2>DIY Rocket System</h2><p>This project explores the fundamentals of rocket engineering through the development of an experimental DIY rocket system incorporating electronic control and launch technologies. The system features an onboard flight stabilisation unit designed to monitor and maintain flight stability, along with an electronic ignition and launch system for controlled launch operations. The project focuses on rocket airframe design, aerodynamic stability, electronic system integration, flight monitoring, onboard instrumentation and control system development. It demonstrates the practical application of aerospace engineering principles through the integration of mechanical structures, electronics and flight stabilisation technologies.</p><div class="grid"><figure><a href="https://youtube.com/shorts/nE1gwWy7uQs?feature=share" target="_blank" rel="noopener"><img src="images/drone17.jpg" alt="DIY Rocket System, photo 1" loading="lazy"></a><figcaption><a href="https://youtube.com/shorts/nE1gwWy7uQs?feature=share" target="_blank" rel="noopener">Watch video 1 on YouTube</a></figcaption></figure><figure><a href="https://youtube.com/shorts/ZG3zfx3aa7Q?feature=share" target="_blank" rel="noopener"><img src="images/drone18.jpg" alt="DIY Rocket System, photo 2" loading="lazy"></a><figcaption><a href="https://youtube.com/shorts/ZG3zfx3aa7Q?feature=share" target="_blank" rel="noopener">Watch video 2 on YouTube</a></figcaption></figure><figure><a href="https://youtube.com/shorts/Ot6fArr7-Uk?feature=share" target="_blank" rel="noopener"><img src="images/drone19.jpg" alt="DIY Rocket System, photo 3" loading="lazy"></a><figcaption><a href="https://youtube.com/shorts/Ot6fArr7-Uk?feature=share" target="_blank" rel="noopener">Watch video 3 on YouTube</a></figcaption></figure><figure><a href="https://youtube.com/shorts/dCnbaL6rFpY?feature=share" target="_blank" rel="noopener"><img src="images/drone20.jpg" alt="DIY Rocket System, photo 4" loading="lazy"></a><figcaption><a href="https://youtube.com/shorts/dCnbaL6rFpY?feature=share" target="_blank" rel="noopener">Watch video 4 on YouTube</a></figcaption></figure></div></section>
+<section id="contact"><h2>Contact</h2><p><a href="mailto:karthikaeromodeller@gmail.com">karthikaeromodeller@gmail.com</a></p></section>
+</main></body></html>
